@@ -1,5 +1,4 @@
-1. Faça backup da planilha.
-2. Substitua o código do Apps Script por apps_script_atualizado.txt.
-3. Execute atualizarDestaques (planilha existente) ou configurar (nova).
-4. Gerenciar implantações > editar > nova versão > implantar.
-5. Publique index.html, style.css, script.js e imagens/ícones no GitHub. Não publique o Apps Script.
+Atualização de boas-vindas do catálogo Seu Vinícius Bebidas.
+Substitua os arquivos index.html, style.css e script.js no GitHub. Os ícones e a logo foram mantidos.
+Não é necessário alterar o Apps Script, ListCaixa ou Google Sheets. A URL existente foi preservada.
+A oferta no banner aparece quando há produtos com economia ativa e estoque suficiente. O limite vem da API; o banner aparece uma vez por sessão da aba.
