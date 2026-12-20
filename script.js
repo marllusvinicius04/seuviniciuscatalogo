@@ -10,5 +10,5 @@ let busy=0,toastTimer,selectedProduct=null,quantity=1;function startLoading(t){b
 $('adminSearch').oninput=drawAdmin;$('onlyFeatured').onchange=drawAdmin;
 $('grid').addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-home')||b.hasAttribute('data-category')){category=b.hasAttribute('data-home')?'Todos':b.dataset.category;$('search').value='';render();$('shopTitle').scrollIntoView({block:'start',behavior:'smooth'})}else if(b.dataset.slide){let t=b.closest('.shelf').querySelector('.shelf-track');t.scrollBy({left:Number(b.dataset.slide)*t.clientWidth*.85,behavior:'smooth'})}});
 // COLE A URL /exec DA IMPLANTAÇÃO AQUI:
-const API_URL = 'https://script.google.com/macros/s/AKfycbz8Sx-VEC5w4WORkXfl617Q3dyPwufacE3S3ZoNpupd2KVxVRCV5B4DgVdpMTc8hMIK/exec';
+const API_URL = 'https://script.google.com/macros/s/AKfycbwCOs3H3GunNFfsmRIrNUcFl2Ey7bf50gKwu7ZM8Bz_aFlDqbZ_W0zNER9coo_TC4g-/exec';
 render();refresh().catch(e=>{$('status').textContent='Prévia • '+e.message});
