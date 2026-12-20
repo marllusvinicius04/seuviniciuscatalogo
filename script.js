@@ -11,7 +11,7 @@ let busy=0,toastTimer,selectedProduct=null,quantity=1;function startLoading(t){b
 $('adminSearch').oninput=drawAdmin;$('onlyFeatured').onchange=drawAdmin;
 $('grid').addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-home')||b.hasAttribute('data-category')){category=b.hasAttribute('data-home')?'Todos':b.dataset.category;$('search').value='';render();$('shopTitle').scrollIntoView({block:'start',behavior:'smooth'})}else if(b.dataset.slide){let t=b.closest('.shelf').querySelector('.shelf-track');t.scrollBy({left:Number(b.dataset.slide)*t.clientWidth*.85,behavior:'smooth'})}});
 // COLE A URL /exec DA IMPLANTAÇÃO AQUI:
-const API_URL = 'https://script.google.com/macros/s/AKfycbzlGekKvjKgslxF_2Go04gn-8fSuCEUJXsed7zmsYHtDPY0CC5Sg3z4xrzb9B_SE_5Bhg/exec';
+const API_URL = 'https://script.google.com/macros/s/AKfycbyc0E5DJMSzh6Bv4QO39UQR5GPLjZPFtgpwPr2Ic9QsnqgeTs_2YYzEFGf3NI194BB-5w/exec';
 data={products:[],categories:[],settings:{open:false,minimum:60,urucui:6,benedito:12,portal:15,phone:''}}; $('menu').hidden=true;render();refresh().catch(e=>{$('status').textContent='Prévia • '+e.message});
 
 function cashUI(){const cash=$("payment").value==="Dinheiro";$("cashFields").hidden=!cash;$("cashReceived").required=cash;$("cashReceived").min=(sum()+delivery()).toFixed(2);$("cashChange").textContent="Troco: "+money(Math.max(0,Number($("cashReceived").value)-sum()-delivery()));}document.addEventListener("input",cashUI);document.addEventListener("change",cashUI);document.addEventListener("click",()=>cashUI());cashUI();
