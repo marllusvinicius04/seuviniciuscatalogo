@@ -1,0 +1,5 @@
+1. Faça backup da planilha.
+2. Substitua o código do Apps Script por apps_script_atualizado.txt.
+3. Execute atualizarDestaques (planilha existente) ou configurar (nova).
+4. Gerenciar implantações > editar > nova versão > implantar.
+5. Publique index.html, style.css, script.js e imagens/ícones no GitHub. Não publique o Apps Script.
