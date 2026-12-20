@@ -11,5 +11,5 @@ let busy=0,toastTimer,selectedProduct=null,quantity=1;function startLoading(t){b
 $('adminSearch').oninput=drawAdmin;$('onlyFeatured').onchange=drawAdmin;
 $('grid').addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-home')||b.hasAttribute('data-category')){category=b.hasAttribute('data-home')?'Todos':b.dataset.category;$('search').value='';render();$('shopTitle').scrollIntoView({block:'start',behavior:'smooth'})}else if(b.dataset.slide){let t=b.closest('.shelf').querySelector('.shelf-track');t.scrollBy({left:Number(b.dataset.slide)*t.clientWidth*.85,behavior:'smooth'})}});
 // COLE A URL /exec DA IMPLANTAÇÃO AQUI:
-const API_URL = 'https://script.google.com/macros/s/AKfycbxRidtGoXBKuXAsEo57ISS8I-aqsvJI6dthgLXTI2P_icvuKWhWUFQ7zOM9HG27r4aMBA/exec';
+const API_URL = 'https://script.google.com/macros/s/AKfycbxNo3BXry6k3KiE39Oe59PMKgn29Pex9qi99yurjEhJo5GjYaSXqyNcm6bXIYCIYzT7OQ/exec';
 data={products:[],categories:[],settings:{open:false,minimum:60,urucui:6,benedito:12,portal:15,phone:''}}; $('menu').hidden=true;render();refresh().catch(e=>{$('status').textContent='Prévia • '+e.message});
