@@ -11,3 +11,27 @@ body:not(.adminmode){background:#fff;color:#101d33}body:not(.adminmode)>header{b
 
 /* V3: vitrines e gestão */
 .shelves{display:block;min-width:0}.shelf{margin:0 0 30px}.shelf-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px}.shelf-head h3{font-size:clamp(20px,3vw,28px);margin:0;color:#08265e;letter-spacing:-.04em}.shelf-actions{display:flex;gap:5px;align-items:center}.shelf-actions button,.back-catalog{background:#e9eef8;color:#08265e;padding:9px 12px;white-space:nowrap}.shelf-actions button:last-child{background:transparent;font-size:13px}.shelf-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scrollbar-width:thin}.shelf-track .product{flex:0 0 clamp(175px,23%,255px);min-width:0;scroll-snap-align:start}.full-category .back-catalog{margin-bottom:16px}.bag-icon{width:22px;height:22px;flex:none}#finishOrder{display:flex;align-items:center;gap:10px}#finishOrder.has-items .bag-icon{animation:bagbounce 2s infinite}@keyframes bagbounce{0%,65%,100%{transform:translateY(0)}75%{transform:translateY(-6px) rotate(-8deg)}85%{transform:translateY(0)}92%{transform:translateY(-3px)}}.adminbody{background:#f0f3f8}.adminnav{background:#071b43}.adminnav strong{letter-spacing:-.04em}.adminbody .metrics{grid-template-columns:repeat(4,minmax(0,1fr))}.adminbody .metric{border:0;box-shadow:0 4px 18px #08265e0b;border-top:3px solid #ffd126}.admin-toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}.admin-toolbar h3{margin:0!important;font-size:23px}.admin-toolbar small{color:#65748a}.admin-toolbar .primary{width:auto;white-space:nowrap}.feature-option{display:flex;align-items:center;gap:8px;padding:10px;background:#f3f6fb;border-radius:10px}.feature-btn{background:#eef2f8;color:#08265e}.feature-btn.chosen{background:#fff0a6;color:#624500}.admin .product .info{gap:7px}.admin .product .info button{margin:0}.admin .product{box-shadow:none}.adminbody #adminSearch{max-width:480px}@media(max-width:600px){.shelf-track .product{flex-basis:46%;min-width:140px}.shelf-actions button[data-slide]{display:none}.shelf-track{gap:10px}.adminbody .metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-toolbar{align-items:flex-start}.admin-toolbar .primary{font-size:12px}.adminnav{box-shadow:0 4px 12px #08265e20}.shelf-head h3{font-size:21px}}@media(prefers-reduced-motion:reduce){#finishOrder.has-items .bag-icon{animation:none}}
+
+/* Economia por quantidade: destaque da oferta e feedback de preço. */
+#shop .product .economy-pic{padding-top:46px}
+.economy-badge{position:absolute;top:8px;right:8px;width:76px;height:76px;border-radius:50%;background:#08733f;color:white;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.05;box-shadow:0 3px 10px #064e3b26;border:2px solid #fff;font-size:10px;font-weight:800;z-index:1}
+.economy-badge small{font-size:9px;font-weight:650;margin-top:3px}
+.economy-badge strong{font-size:23px;line-height:1.08;margin-top:1px}
+#shop .price.economy-price,.economy-price{color:#08733f!important;font-weight:800}
+.discount-applied{display:block;color:#08733f;font-weight:750;font-size:12px;line-height:1.35}
+#modalPrice{font-size:20px;font-weight:750}
+#modalDiscount{margin-top:5px}
+#modalProductTotal{margin-top:9px}
+.cart-item-info{display:flex;flex-direction:column;gap:4px;min-width:0;overflow-wrap:anywhere}
+.cart-item .step{flex:none}
+.discount-row{color:#08733f;background:#ecf8f0;border:0;border-radius:10px;padding:12px 10px;margin:4px 0;font-weight:700}
+.bar-savings{font-size:11px;color:#08733f;font-weight:750;margin-top:3px}
+@media(max-width:650px){
+  .economy-badge{width:64px;height:64px;top:6px;right:6px;font-size:9px}
+  .economy-badge small{font-size:8px}
+  .economy-badge strong{font-size:19px}
+  #shop .product .economy-pic{padding-top:35px}
+  .barinner{gap:8px}
+  body:not(.adminmode) .bar button{padding:12px 14px;font-size:13px}
+}
+@media(max-width:350px){body:not(.adminmode) .bar button{padding:10px;font-size:11px;gap:6px}}
